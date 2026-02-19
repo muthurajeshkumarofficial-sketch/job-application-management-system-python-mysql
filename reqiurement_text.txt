@@ -1,0 +1,8 @@
+## Technologies Used
+
+- Python 3.x
+- MySQL
+- PyMySQL
+- Pandas
+
+---
